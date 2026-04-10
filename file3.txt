@@ -1,1 +1,15 @@
 Welcome to cv corp
+git branch -M main
+git remote add origin "here get link from github"
+git remote -v
+ git push -u origin main ----"browser open"f
+
+
+ git switch
+ git branch b1
+ b1.txt
+ add
+ commit push
+
+
+ 
